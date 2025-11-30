@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Model Input Form</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f5f5f5;
+            padding: 40px;
+        }
+        .container {
+            background: #fff;
+            width: 400px;
+            margin: 0 auto;
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        h2 {
+            text-align: center;
+        }
+        label {
+            font-weight: bold;
+            margin-bottom: 6px;
+            display: block;
+        }
+        input, select {
+            width: 100%;
+            padding: 8px;
+            margin-bottom: 15px;
+            border-radius: 4px;
+            border: 1px solid #ccc;
+        }
+        button {
+            width: 100%;
+            padding: 10px;
+            background: #4CAF50;
+            color: white;
+            font-size: 16px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+        button:hover {
+            background: #45a049;
+        }
+    </style>
+
+</head>
+<body>
+
+    <div class="container">
+        <h2>Protein Model Prediction</h2>
+
+        <form action="/predict" method="POST">
+            
+            <!-- Example Inputs (customize based on your model features) -->
+            <label for="protein1">Protein Feature 1</label>
+            <input type="number" step="any" id="protein1" name="protein1" required>
+
+            <label for="protein2">Protein Feature 2</label>
+            <input type="number" step="any" id="protein2" name="protein2" required>
+
+            <label for="protein3">Protein Feature 3</label>
+            <input type="number" step="any" id="protein3" name="protein3" required>
+
+            <label for="treatment">Treatment</label>
+            <select id="treatment" name="treatment">
+                <option value="vehicle">Vehicle</option>
+                <option value="drug_1">Drug 1</option>
+                <option value="drug_2">Drug 2</option>
+            </select>
+
+            <button type="submit">Predict</button>
+        </form>
+    </div>
+
+</body>
+</html>
